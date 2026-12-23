@@ -4,7 +4,7 @@
  *        Orion watchdog: Cortex-M4 hardware watchdog, exposed as /dev/watchdog0.
  *        Reset reason available via ti-syscmd get_throttled and dmesg.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "watchdog_and_reset_lib.h"
 #include "../platform_orion_stm32mp1.h"

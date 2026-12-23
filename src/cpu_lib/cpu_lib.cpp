@@ -3,7 +3,7 @@
  * @brief Implementation file for CpuTesting class — Orion Platform (ST STM32MP157F)
  * @details Tests the quad-core Cortex-A7 CPU running at up to 2.4 GHz.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "cpu_lib.h"
 #include "../platform_orion_stm32mp1.h"

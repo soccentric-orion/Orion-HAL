@@ -6,7 +6,7 @@
  *        NVIDIA-specific and not present on Orion; those tests document the
  *        equivalent Orion accelerator stack (VideoCore VII / libcamera / MMAL).
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "software_interface_lib.h"
 #include "../platform_orion_stm32mp1.h"

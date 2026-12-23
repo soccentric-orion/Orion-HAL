@@ -2,7 +2,7 @@
  * @file video_encode_decode_lib.cpp
  * @brief Implementation file for VideoEncodeDecodeTesting class – Orion Platform
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC *
+ * @copyright (C) SOCCENTRIC LLC *
  * Orion video codec hardware specifications (ST STM32MP157F VPU / Cortex-M4):
  *   orion_compatible-codec (V4L2 M2M firmware codec via VPU):
  *     - H.264 encode up to 1920×1080 @ 60 fps

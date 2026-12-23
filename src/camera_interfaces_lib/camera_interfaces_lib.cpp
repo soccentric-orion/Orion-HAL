@@ -3,7 +3,7 @@
  * @brief Implementation file for CameraInterfacesTesting class
  *        Target platform: Orion Platform (ST STM32MP157F + Cortex-M4)
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "camera_interfaces_lib.h"
 #include "../platform_orion_stm32mp1.h"

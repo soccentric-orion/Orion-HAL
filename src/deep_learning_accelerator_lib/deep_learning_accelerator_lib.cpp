@@ -9,7 +9,7 @@
  *        All mathematical correctness tests (convolution, BN, activation, …)
  *        run in software on the Cortex-A7 CPU.
  * @author sandesh ghimire
- * @copyright (C) Soccentric LLC */
+ * @copyright (C) SOCCENTRIC LLC */
 
 #include "deep_learning_accelerator_lib.h"
 #include "../platform_orion_stm32mp1.h"
